@@ -832,3 +832,4 @@ timestamp,last_updated,location,condition,temperature,feels_like,humidity,wind_s
 2026-12-12 11:38,2026-12-12 19:30,Changzhou/China,Light rain,9.3,7.0,80,15.1
 2026-12-13 09:22,2026-12-13 17:15,Changzhou/China,Moderate rain,9.3,6.3,92,21.6
 2026-12-14 09:46,2026-12-14 17:30,Changzhou/China,Overcast,4.8,1.5,65,15.1
+2026-12-15 15:52,2026-12-15 23:45,Changzhou/China,Light snow,2.2,-0.7,80,10.1
